@@ -34,6 +34,11 @@ temp/
 # Generated outputs and uploads
 output/
 uploads/
+data/
+
+# Local report/docs not needed in remote
+PROJECT_*.md
+TECHNOLOGY_RECOMMENDATIONS.md
 
 # Local data artifacts
 *.sqlite3
